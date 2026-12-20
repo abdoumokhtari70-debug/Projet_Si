@@ -1,3 +1,4 @@
 from django.db import models
 
-# Create your models here.
+# لا توجد جداول مستقلة لهذا التطبيق في النسخة المبسطة (MVP):
+# ستُحسب الإحصاءات لاحقاً في views.py من باقي التطبيقات.
