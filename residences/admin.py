@@ -1,3 +1,5 @@
 from django.contrib import admin
+from .models import Residence, Chambre
 
-# Register your models here.
+admin.site.register(Residence)
+admin.site.register(Chambre)
